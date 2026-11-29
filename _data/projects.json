@@ -79,11 +79,20 @@
   {
     "id": "moments-to-speak",
     "name": "Moments-to-Speak",
-    "status": "coming_soon",
+    "status": "full",
     "place": "cave",
     "page": "/projects/moments-to-speak/",
     "story": "A set of written conversations about noticing when someone needs a gentle check-in.",
-    "links": []
+    "links": [
+      {
+        "label": "Repo (936 conversations)",
+        "url": "https://github.com/sequimelectronics/moments-to-speak"
+      },
+      {
+        "label": "Try the twin puzzle",
+        "url": "https://github.com/sequimelectronics/moments-to-speak/blob/main/docs/TWIN_PUZZLE.md"
+      }
+    ]
   },
   {
     "id": "judgement-call",
