@@ -103,7 +103,7 @@ class ProjectDataTests(unittest.TestCase):
                 "ai-beach": "full",
                 "debate-hall": "full",
                 "mom": "coming_soon",
-                "moments-to-speak": "coming_soon",
+                "moments-to-speak": "full",
                 "judgement-call": "coming_soon",
             },
         )
