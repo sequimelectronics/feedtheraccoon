@@ -44,6 +44,7 @@ ALLOWED_LINK_HOSTS = {
     "www.linkedin.com": "/in/",  # Becky's LinkedIn (Contact, 2026-11-21)
     "openreview.net": "/profile",  # Becky's OpenReview profile (Contact, 2026-11-21)
     "openversions.com": "/northaven",  # independent claim checks of FadeBench (2026-11-21)
+    "hub.valency.io": "/works/",  # FadeBench on Valency Hub (2026-11-30)
 }
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
