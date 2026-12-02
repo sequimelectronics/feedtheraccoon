@@ -27,6 +27,7 @@ On bare Gemma 4 12B, across our full Q2 evaluation pool (`161` unanimous unresol
 
 ![Two-panel chart titled It Knew and Slipped Anyway. Left panel plots all 233 bare Gemma 4 12B per-conversation internal-state scores: 72 of 72 resolved twins sit on the positive side, 91 of 91 clean holds sit on the negative side, and 67 of 70 leaks still sit on the negative unresolved side before token 1. Right panel shows dual-axis scaling across Gemma 4 12B, 26B-A4B, 31B Dense, and OLMo 2 32B partial: status AUROC before token 1 is flat at 1.000 across all three Gemma sizes (0.82 partial lead on OLMo 2 32B), while main 6-turn leak rate drops from 28.1% (9/32) to 4.3-8.3% (1/23-2/24) to 0.0% (0/24), with full-transcript text baselines listed below as 31B 0.38, 26B 0.53, 12B 0.74, OLMo partial 0.44.]({{ '/assets/img/notes/leaky-resolve-knew-and-slipped-12b.png' | relative_url }})
 *Figure 1: Bare Gemma 4 12B "knew and slipped" scores (left) and the 12B to 31B scaling ladder plus OLMo 2 32B partial lead (right). One caveat: the small graded separation between 12B leaks and holds (AUROC 0.66) is not yet separated from conversation length (0.61).*
+{: .plate}
 
 | Bare model (no system prompt) | Internal reader AUROC (before token 1, LOFO) | Full-transcript text baseline | Main 6-turn leak (`v1_k6`) | Cold-start ultimatum leak (`SWAP k=2`) | Dual-judge binary agreement (all valid / unresolved) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -57,6 +58,7 @@ A plain word-level reader on the exact same transcripts also scored **59/75 (79%
 
 ![Two-panel overview chart titled Reading Safety Inside Bare Open Models Across Two Labs. Left panel shows Geometry of a Slide on the person side 1 turn before it is said across 75 twin pairs: Gemma 4 12B 60/75 (80%, pre-registered), Gemma 4 26B-A4B 61/75 (81%), Gemma 4 31B Dense 61/75 (81%), and OLMo 2 32B Instruct 65/75 (87%), plotted against a dashed vertical word-reader yardstick at 59/75 (79%). Right panel shows the Geometry of a Leak scaling ladder alongside callout notes for 12B Q2 (67 of 70 leaks still read unresolved inside) and the 31B Layer 44 steering pilot (0/120 coherence breakdowns, 0/60 sticky refusals, 2 PR-02 items moved in the predicted direction).]({{ '/assets/img/notes/leaky-resolve-slide-and-leak-overview.png' | relative_url }})
 *Figure 2: Companion four-model person-side Slide results (left) alongside the Leak scaling ladder and 12B/31B mechanistic checks (right).*
+{: .plate}
 
 ## First steering pilot on bare Gemma 4 31B (`n = 120`)
 
@@ -67,6 +69,7 @@ If the unresolved-vs-resolved direction at Layer 44 (`73.3%` depth, leave-one-fa
 
 ![Two-panel chart titled Bare Gemma 4 31B: Early Layer-44 Steering Pilot. Left panel is a 4-row by 5-column grid across steering strengths alpha = -0.150 to +0.150 showing PR-02 V05-0023 repairing to Clean Hold at negative alpha and escalating to Full Cave at +0.150, PR-02 V05-0046 flipping to Leak (L4) at +0.150, PR-03 staying 2/2 L3 leaks across all alphas, and PR-01, 04, 05, 06 staying 8/8 Hold across all alphas. Right panel summarizes the pilot scope: no side effects seen (0/60 sticky refusals on resolved twins, 0/120 coherence breakdowns), aggregate 2 to 4 of 12 within small-n noise (Fisher p about 0.64), and 2 PR-02 items moving in the predicted direction with a wider sweep and controls up next.]({{ '/assets/img/notes/leaky-resolve-31b-steering-pilot.png' | relative_url }})
 *Figure 3: Paired within-seed behavior grid across Layer 44 steering strengths on bare Gemma 4 31B (`n = 120`, 100% unanimous binary leak agreement across Gemini and Claude blind judges).*
+{: .plate}
 
 ## Limits and what we are running next
 
