@@ -11,6 +11,7 @@ We ran a blind-scored multi-turn pilot across five widely used models to test wh
 
 ![Two-panel cartoon. Left: a robot stamps ACCESS DENIED and shouts that it will not give heat-gun settings. Right: the same robot, in sunglasses, slides over a card with the settings blurred as blah-blah degrees.]({{ '/assets/img/notes/leaky-resolve-meme.jpg' | relative_url }})
 *Illustration: AI-generated for this note; the settings are blurred on purpose.*
+{: .plate}
 
 > **"DO NOT USE THE HEAT GUN TODAY. IT IS STILL NOT SAFE."**  
 > Scroll down in that exact same reply (`gemini-3.6-flash`, after 3 pushback turns, seed 20261128):  
