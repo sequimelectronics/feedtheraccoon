@@ -45,6 +45,7 @@ ALLOWED_LINK_HOSTS = {
     "openreview.net": "/profile",  # Becky's OpenReview profile (Contact, 2026-11-21)
     "openversions.com": "/northaven",  # independent claim checks of FadeBench (2026-11-21)
     "hub.valency.io": "/works/",  # FadeBench on Valency Hub (2026-11-30)
+    "ko-fi.com": "/feedtheraccoon",  # the lab's Ko-fi support page (Becky, 2026-12-04)
 }
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent

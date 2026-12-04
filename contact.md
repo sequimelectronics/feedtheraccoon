@@ -17,6 +17,15 @@ Email: <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>
 Address coming soon.
 {% endif %}
 
+## Support the lab
+
+The research runs on rented GPU time and a small set of AI tools. If you'd like to help it keep going:
+
+- [Ko-fi](https://ko-fi.com/feedtheraccoon): one-time or monthly support
+- [GitHub Sponsors](https://github.com/sponsors/sequimelectronics)
+
+GPU time, a small grant, or an allocation for independent evaluation work helps too. Write to me at the address above.
+
 Elsewhere on the web:
 
 - [alphaXiv profile](https://www.alphaxiv.org/@becky-r-northaven)
