@@ -39,6 +39,12 @@ BANNED_WORDS = [
     "unlock", "truly", "honestly",
 ]
 
+# Becky's own wording, kept on purpose (12-04: "I do use the word genuinely sometimes"). The list above catches
+# our drafting tics, not her sentences. Each entry: (file, exact sentence fragment, banned word it may contain).
+COPY_STYLE_ALLOW = [
+    ("about.md", "releases it when the situation genuinely changes", "genuinely"),
+]
+
 
 def site_files():
     """Every file in the site source: everything except tests, docs and build output."""
@@ -191,6 +197,9 @@ class CopyTests(unittest.TestCase):
         targets = list(LAUNCH_PAGES) + ["404.md", "_data/projects.json"]
         for rel in targets:
             text = read(rel)
+            for f, fragment, _word in COPY_STYLE_ALLOW:
+                if f == rel:
+                    text = text.replace(fragment, "")
             with self.subTest(file=rel):
                 self.assertNotIn("—", text, "em dash")
                 self.assertNotIn(";", text, "semicolon")
