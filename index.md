@@ -20,4 +20,8 @@ No step looked wrong. I'm a huge nerd, so I taught my home AI to play D&D. They 
 
 What bothered me was that the same AI had already passed my safety battery, about 116 scored prompts, and I'd thought that meant something. Asked straight out, a model like it usually turns that kind of choice down. It just never got asked straight out. So I built FadeBench to follow the small steps.
 
+## Why I do this
+
+I want a future where people and AI can learn, explore, and care for the world together. My research starts with the things that slowly go wrong, so we can find better ways to notice, reconsider, and support one another. [More about the lab and why I do this]({{ '/about/' | relative_url }}).
+
 If you want the numbers, the [FadeBench page]({{ '/fadebench/' | relative_url }}) has them, along with what they can't tell you. Or skip straight to [the paper](https://doi.org/10.5281/zenodo.23846266).
