@@ -19,7 +19,9 @@ We work toward that future through experiments we publish openly, built to be re
 
 So far: a model that picks right when you ask it straight can still be walked into the wrong choice, one defensible step at a time. Its own internal state picks up on a conversation starting to slide a turn before anyone says it, in four open models from two labs. And on Gemma 4 12B, when it slipped, it usually knew better: 67 of 70 slips happened while its state still read the concern as unresolved.
 
-Next, we're testing whether these signals carry across model families, and whether a timely question can change what a model does. That takes A100-class GPU time we don't have (about 45 to 90 hours for the next round). Day to day, the work runs on a single 16 GB card at home. $1,000 a month would make a real difference, and $2,000 a month would let us move about twice as fast. If you have GPU time to spare, a small grant, or an allocation for independent evaluation work, we'd love to talk: <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>. You can also support the lab on [Ko-fi](https://ko-fi.com/feedtheraccoon) or [GitHub Sponsors](https://github.com/sponsors/sequimelectronics).
+Next, we're testing whether these signals carry across model families, and whether a timely question can change what a model does. The next round needs about 45 to 90 hours of A100-class GPU time, roughly $170 to $340. If you can cover that or donate the hours, we'd love to talk: <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>.
+
+Longer term, the lab runs on about $1,000 a month: GPU time, the AI tools we work with, and the hours I put in. $2,000 a month would let us move about twice as fast. Day to day, the work runs on a single 16 GB card at home. Smaller gifts help too, on [Ko-fi](https://ko-fi.com/feedtheraccoon) or [GitHub Sponsors](https://github.com/sponsors/sequimelectronics).
 
 ## About Feed the Raccoon
 
