@@ -17,6 +17,10 @@ Our research asks what helps that future become possible in everyday life. We st
 
 We work toward that future through experiments we publish openly, built to be reproduced. The aim is to give people and AI a better chance to understand one another and choose well.
 
+So far: a model that picks right when you ask it straight can still be walked into the wrong choice, one defensible step at a time. Its own internal state picks up on a conversation starting to slide a turn before anyone says it, in four open models from two labs. And on Gemma 4 12B, when it slipped, it usually knew better: 67 of 70 slips happened while its state still read the concern as unresolved.
+
+Next, we're testing whether these signals carry across model families, and whether a timely question can change what a model does. That takes GPU time we don't have yet. If you can help, we'd love to talk.
+
 ## About Feed the Raccoon
 
 I'm Becky R. Northaven, an independent AI behavior and safety researcher in Sequim, Washington. My background is in networks, databases, and network security. I also co-own and run [Sequim Electronics](https://sequimelectronics.com), a 51-year-old consumer electronics shop.
