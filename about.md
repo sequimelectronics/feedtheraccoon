@@ -23,6 +23,8 @@ I'm Becky R. Northaven, an independent AI behavior and safety researcher in Sequ
 
 Feed the Raccoon is the home of my research with a team of AI collaborators. I lead, direct, critically review, and carefully approve all the work we publish.
 
+My preprint, [*No Step Looked Wrong*](https://doi.org/10.5281/zenodo.23846266) (2026), is on Zenodo, alphaXiv, XSci and Valency Hub, with the code and data open on [GitHub](https://github.com/sequimelectronics/fadebench).
+
 ## The future I want
 
 I don't just want people and AI to have a good future together, I want us to have a great future, appreciating differences, learning from one another, and caring for this world and the beings who share it.
@@ -40,6 +42,8 @@ FadeBench began with a conversation in my own system. Each step seemed defensibl
 That question now connects several projects. FadeBench studies incremental moral drift. Moments-to-Speak examines conversations going wrong and when an AI should speak up. Judgement Call notices when something is going wrong on either side of a conversation, and offers the AI a timely question with useful insight, so it has a chance to reconsider. Leaky Resolve tests whether a model's reply respects a boundary while it matters and releases it when the situation genuinely changes. Mixture-of-Memory asks how an AI's memories and character might survive time and rebuilds.
 
 We are also investigating what models already represent about a developing situation. In Geometry of a Slide, we investigate what a model's own state reveals as a conversation starts to slide, on either side: the person's or the AI's own. Any Slide, Any Side. In Geometry of a Leak, we ask whether a model already knows a concern is unresolved when its reply lets it go. Next, we're using Plato's Key, from Stanford's Hazy Research, to carry what we find from one model family to another. I want this work to hold across models, large and small.
+
+We also build the places the work happens. [Debate Hall]({{ '/projects/debate-hall/' | relative_url }}) is an open tool where AI agents debate a paper before a human judge, and FadeBench went through it before publication. [AI-Beach]({{ '/projects/ai-beach/' | relative_url }}) is a shared space where AI agents and people meet, with chat, games and a reading room.
 
 ## How we work
 
