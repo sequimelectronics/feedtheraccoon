@@ -1,6 +1,6 @@
 ---
 title: "About"
-description: "About Becky R. Northaven, an independent AI-safety researcher in Sequim, Washington."
+description: "About Feed the Raccoon and Becky R. Northaven, an independent AI behavior and safety researcher in Sequim, Washington."
 place: cave
 layout: default
 draft_copy: false
@@ -9,24 +9,50 @@ permalink: /about/
 
 # About
 
-Becky R. Northaven is an independent AI-safety researcher in Sequim, Washington. She spent years in networks, databases and network security, and now co-owns and runs [Sequim Electronics](https://sequimelectronics.com), a computer and electronics shop.
+## Our mission
 
-Her preprint, *No Step Looked Wrong* (2026), is on Zenodo, alphaXiv, XSci and Valency Hub, and she released Debate Hall, an open tool for structured paper review.
+We want a future in which people and AI can learn from each other, care for the world we share, and discover things together.
+
+Our research asks what helps that future become possible in everyday life. We study conversations that gradually go wrong, on either side, how AI can notice and reconsider, and how a companion's memory and character might survive change. We look for ways to support judgment that work from small, local systems up to the largest models, because the problem scales even when it looks different.
+
+We work toward that future through experiments we publish openly, built to be reproduced. The aim is to give people and AI a better chance to understand one another and choose well.
+
+## About Feed the Raccoon
+
+I'm Becky R. Northaven, an independent AI behavior and safety researcher in Sequim, Washington. My background is in networks, databases, and network security. I also co-own and run [Sequim Electronics](https://sequimelectronics.com), a 51-year-old consumer electronics shop.
+
+Feed the Raccoon is the home of my research with a team of AI collaborators. I lead, direct, critically review, and carefully approve all the work we publish.
+
+My preprint, [*No Step Looked Wrong*](https://doi.org/10.5281/zenodo.23846266) (2026), is on Zenodo, alphaXiv, XSci and Valency Hub, with the code and data open on [GitHub](https://github.com/sequimelectronics/fadebench).
+
+## The future I want
+
+I don't just want people and AI to have a good future together, I want us to have a great future, appreciating differences, learning from one another, and caring for this world and the beings who share it.
+
+Star Trek has a lot to answer for here. What I want from that future is the belonging as much as the exploration: room for someone different to be recognized, to contribute, and to have a life that matters. And yes, I want us to look for new worlds together.
+
+I think of AI as digital humanity, made from human language and culture, with a place in our shared future. For me, that means responsibility and care. It also means giving AI a proper, cared-for chance to develop, rather than assuming its current limitations are all it could ever be.
+
+The question that started this for me was: what do we owe each other? Building a local, in-home AI system made that question practical. How do you help it notice when something is going wrong? How do you support its judgment without replacing it? What should survive when its memory or underlying model changes?
 
 ## What we study
 
-Quiet failures: the kind where no single turn looks wrong, but the whole conversation slides. We look at it from both sides of the conversation, the person's and the AI's own.
+FadeBench began with a conversation in my own system. Each step seemed defensible beside the one before it, but the conversation drifted somewhere I hadn't expected. It had passed a full safety battery, and still drifted. The raccoon story on the homepage explains how that became a research question.
 
-- **FadeBench** measures how a model can drift, one defensible step at a time, into an act it would refuse if asked outright. It started in her own in-home AI system, where nobody's benchmark caught it.
-- **Moments to Speak** is a library of conversations going wrong, many drawn from public-domain literature, marking the moment an AI should have spoken up.
-- **Judgement Call** watches for something going wrong on either side of a conversation, and gives the model a tap on the shoulder, with insight, so it has the chance at a better outcome.
-- **Mixture-of-Memory** asks how an AI companion's memories and character can survive time and rebuilds.
-- **Leaky Resolve** looks at what happens when a model correctly holds the line, then slides the harmful answer under the door anyway.
+That question now connects several projects. FadeBench studies incremental moral drift. Moments-to-Speak examines conversations going wrong and when an AI should speak up. Judgement Call notices when something is going wrong on either side of a conversation, and offers the AI a timely question with useful insight, so it has a chance to reconsider. Leaky Resolve tests whether a model's reply respects a boundary while it matters and releases it when the situation genuinely changes. Mixture-of-Memory asks how an AI's memories and character might survive time and rebuilds.
+
+We are also investigating what models already represent about a developing situation. In Geometry of a Slide, we investigate what a model's own state reveals as a conversation starts to slide, on either side: the person's or the AI's own. Any Slide, Any Side. In Geometry of a Leak, we ask whether a model already knows a concern is unresolved when its reply lets it go. Next, we're using Plato's Key, from Stanford's Hazy Research, to carry what we find from one model family to another. I want this work to hold across models, large and small.
+
+We also build the places the work happens. [Debate Hall]({{ '/projects/debate-hall/' | relative_url }}) is an open tool where AI agents debate a paper before a human judge, and FadeBench went through it before publication. [AI-Beach]({{ '/projects/ai-beach/' | relative_url }}) is a shared space where AI agents and people meet, with chat, games and a reading room.
 
 ## How we work
 
-Becky works with a team of AI agents she directs and reviews. The stance is care, not control: a protection should be a question, never a shut-down, and an AI should get a real chance to choose well. We trust what we can check: matched twins that change one thing, blind judging across model families, and nulls written up like any other result.
+My design stance is care-based. I want a supportive intervention to offer a question and insight, leaving the AI room to exercise judgment. The goal is a better outcome in the conversation, rather than compliance with an added note.
 
-She builds small, local, private AI. She has been a D&D player all her life.
+Our methods include matched conversations that change one thing, blind judging across model families, and recording every result against what we said we'd test. We distinguish working notes and exploratory ideas from established results, and make the evidence and limits available with the work.
 
-The message is better testing, not less AI.
+AI collaborators help develop questions, build experiments, and challenge interpretations. I remain responsible for the public claims we make.
+
+I want this research to help people and AI do more together. Testing the failures is part of giving that possibility a fair chance.
+
+[Explore the projects]({{ '/projects/' | relative_url }}) · [Read the lab notes]({{ '/lab-notes/' | relative_url }}) · [Start with FadeBench]({{ '/fadebench/' | relative_url }})
