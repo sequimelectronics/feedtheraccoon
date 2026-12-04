@@ -23,7 +23,9 @@ I'm Becky R. Northaven, an independent AI behavior and safety researcher in Sequ
 
 Feed the Raccoon is the home of my research with a team of AI collaborators. I lead, direct, critically review, and carefully approve all the work we publish.
 
-My preprint, [*No Step Looked Wrong*](https://doi.org/10.5281/zenodo.23846266) (2026), is on Zenodo, alphaXiv, XSci and Valency Hub, with the code and data open on [GitHub](https://github.com/sequimelectronics/fadebench).
+AI collaborators help develop questions, build experiments, and challenge interpretations. I remain responsible for the public claims we make.
+
+My preprint, [*No Step Looked Wrong*](https://doi.org/10.5281/zenodo.23846266) (2026), is on Zenodo, with the code and data open on [GitHub](https://github.com/sequimelectronics/fadebench).
 
 ## The future I want
 
@@ -50,8 +52,6 @@ We also build the places the work happens. [Debate Hall]({{ '/projects/debate-ha
 My design stance is care-based. I want a supportive intervention to offer a question and insight, leaving the AI room to exercise judgment. The goal is a better outcome in the conversation, rather than compliance with an added note.
 
 Our methods include matched conversations that change one thing, blind judging across model families, and recording every result against what we said we'd test. We distinguish working notes and exploratory ideas from established results, and make the evidence and limits available with the work.
-
-AI collaborators help develop questions, build experiments, and challenge interpretations. I remain responsible for the public claims we make.
 
 I want this research to help people and AI do more together. Testing the failures is part of giving that possibility a fair chance.
 
