@@ -98,13 +98,14 @@ class ProjectDataTests(unittest.TestCase):
         data = projects()
         self.assertEqual(
             [p["id"] for p in data],
-            ["fadebench", "leaky-resolve", "ai-beach", "debate-hall", "mom", "moments-to-speak", "judgement-call"],
+            ["fadebench", "plato-tell", "leaky-resolve", "ai-beach", "debate-hall", "mom", "moments-to-speak", "judgement-call"],
         )
         by_id = {p["id"]: p for p in data}
         self.assertEqual(
             {pid: p["status"] for pid, p in by_id.items()},
             {
                 "fadebench": "full",
+                "plato-tell": "full",
                 "leaky-resolve": "full",
                 "ai-beach": "full",
                 "debate-hall": "full",
