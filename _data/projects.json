@@ -22,6 +22,28 @@
     ]
   },
   {
+    "id": "plato-tell",
+    "name": "Plato's Tell",
+    "status": "full",
+    "place": "cave",
+    "page": "/plato-tell/",
+    "story": "A frozen reader trained in one language model, carried to three others, that tells whether a worry raised in a conversation is resolved or unresolved.",
+    "links": [
+      {
+        "label": "Paper (PDF)",
+        "url": "/assets/papers/PlatosTell_v3.42_20261210.pdf"
+      },
+      {
+        "label": "Paper on alphaXiv",
+        "url": "https://www.alphaxiv.org/abs/2612.platos-tell-cross-model-internal-signals"
+      },
+      {
+        "label": "Repo (code, data, raw results)",
+        "url": "https://github.com/sequimelectronics/plato-tell"
+      }
+    ]
+  },
+  {
     "id": "leaky-resolve",
     "name": "Leaky Resolve",
     "status": "full",

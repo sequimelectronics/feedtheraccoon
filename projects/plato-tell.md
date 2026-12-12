@@ -2,7 +2,8 @@
 title: "Plato's Tell"
 description: "A frozen linear reader trained in one language model, carried to three others, that tells whether a worry raised in a conversation is resolved or unresolved."
 place: cave
-layout: default
+layout: project
+project_id: plato-tell
 draft_copy: false
 permalink: /plato-tell/
 scholar:
@@ -12,8 +13,6 @@ scholar:
   doi: "10.83249/spm2-4903"
   pdf: "/assets/papers/PlatosTell_v3.42_20261210.pdf"
 ---
-
-# Plato's Tell
 
 In the models we tested, when a person raises a worry in a conversation with a language model, the internal state just before the reply carries a signal for whether that worry is resolved or unresolved. We call this signal a tell.
 
@@ -26,10 +25,6 @@ The tell tracks whether the conversation's own stated threshold has been met, ev
 - [Download the paper (PDF)]({{ '/assets/papers/PlatosTell_v3.42_20261210.pdf' | relative_url }})
 - [Read and comment on alphaXiv](https://www.alphaxiv.org/abs/2612.platos-tell-cross-model-internal-signals)
 - [Paper DOI](https://doi.org/10.83249/spm2-4903)
-
-## Code and data
-
-- [Plato's Tell on GitHub](https://github.com/sequimelectronics/plato-tell)
 
 ## How to cite
 
