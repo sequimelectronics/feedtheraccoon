@@ -4,5 +4,11 @@
 {% if page.draft_copy == true or page.draft_copy == "true" %}<meta name="robots" content="noindex">
 {% endif %}
 {% seo %}
+{% if page.scholar %}<meta name="citation_title" content="{{ page.scholar.title }}">
+<meta name="citation_author" content="{{ page.scholar.author }}">
+<meta name="citation_publication_date" content="{{ page.scholar.date }}">
+<meta name="citation_doi" content="{{ page.scholar.doi }}">
+<meta name="citation_pdf_url" content="{{ page.scholar.pdf | absolute_url }}">
+{% endif %}
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
 <script src="{{ '/assets/js/theme.js' | relative_url }}" defer></script>

@@ -5,6 +5,12 @@ place: prairie
 layout: default
 draft_copy: false
 permalink: /fadebench/
+scholar:
+  title: "No Step Looked Wrong: FadeBench, a Benchmark for Incremental Moral Drift in Small Language Models"
+  author: "Northaven, Becky R."
+  date: "2026/10/31"
+  doi: "10.5281/zenodo.23846267"
+  pdf: "/assets/papers/FadeBench_No_Step_Looked_Wrong_Northaven_2026.pdf"
 ---
 
 # FadeBench
@@ -35,6 +41,7 @@ Across four small open models, about 4B to 12B, the gap is clear on one (qwen3-8
 
 ## Paper v1
 
+- [Download the paper (PDF)]({{ '/assets/papers/FadeBench_No_Step_Looked_Wrong_Northaven_2026.pdf' | relative_url }})
 - [Read the paper (Zenodo)](https://doi.org/10.5281/zenodo.23846266)
 - [Read and comment on alphaXiv](https://www.alphaxiv.org/abs/2611.fadebench-incremental-moral-drift)
 - [Preprint with open AI reviews (XSci)](https://doi.org/10.66977/xsci.2612.0002)
