@@ -47,7 +47,7 @@
     "id": "banana-peel",
     "name": "It Saw the Banana Peel and Slipped Anyway",
     "status": "full",
-    "place": "cave",
+    "place": "banana-peel",
     "page": "/banana-peel/",
     "story": "When a language model helps with something it shouldn't, did it miss the problem, or see it and slip anyway? We looked inside Gemma 4 12B just before it replied.",
     "links": [
