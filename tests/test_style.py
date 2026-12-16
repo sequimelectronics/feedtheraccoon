@@ -37,7 +37,7 @@ FONT_SHA256 = {
     "OFL.txt": "f32d22b3908fcad2c86a74000614ec22e6a7f66ea7e867e616026a27aebdc143",
 }
 
-NAV_LABELS = ["FadeBench", "Projects", "Lab Notes", "About", "Contact"]
+NAV_LABELS = ["FadeBench", "Projects", "Lab Notes", "Our Team", "About", "Contact"]
 
 
 def css_body(css, selector):
@@ -194,7 +194,7 @@ class TokenTests(unittest.TestCase):
         labels = re.findall(r'<a href="[^"]*"(?:\{% if [^%]*%\} aria-current="page"\{% endif %\})?>([^<]+)</a>', header)
         self.assertEqual(labels, NAV_LABELS)
         # Paper and Code moved onto the FadeBench page (Becky's site outline, 2026-11-21).
-        for url in ("/fadebench/", "/projects/", "/lab-notes/", "/about/", "/contact/"):
+        for url in ("/fadebench/", "/projects/", "/lab-notes/", "/team/", "/about/", "/contact/"):
             with self.subTest(url=url):
                 self.assertIn("{{ '" + url + "' | relative_url }}", header)
 

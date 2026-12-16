@@ -158,6 +158,95 @@ main {
   border-radius: 0.5rem;
 }
 
+.team-section {
+  margin: 0 0 1.5rem;
+  padding: 1.25rem 1rem;
+  border-radius: 0.75rem;
+  background: color-mix(in srgb, var(--edge) 22%, var(--bg));
+}
+
+.team-section h2 {
+  margin: 0 0 1.25rem;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+  gap: 1rem;
+}
+
+.person-card {
+  position: relative;
+  padding: 1rem;
+  background: var(--bg);
+  border: 2px solid var(--edge);
+  border-radius: 0.5rem;
+  text-align: center;
+  overflow-wrap: break-word;
+}
+
+.person-card h3 {
+  margin: 0.75rem 0 0.25rem;
+  font-size: 1.1rem;
+}
+
+.person-card h3 a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.person-card p {
+  margin: 0;
+}
+
+.person-picture {
+  display: block;
+  width: 8rem;
+  height: 8rem;
+  margin: 0 auto;
+  border: 2px solid var(--control-edge);
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.person-initials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--soft);
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.person-model {
+  color: var(--soft);
+  font-size: 0.9rem;
+}
+
+.person-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.person-head > div {
+  flex: 1 1 15rem;
+}
+
+.person-head h1,
+.person-head p {
+  margin: 0 0 0.25rem;
+}
+
+.person-head .person-picture {
+  width: 11rem;
+  height: 11rem;
+  margin: 0;
+}
+
 .project-lede {
   font-size: 1.15rem;
 }
@@ -298,7 +387,7 @@ main {
 }
 
 @media (forced-colors: active) {
-  .site-nav a, button, .project-card, .plate {
+  .site-nav a, button, .project-card, .person-card, .team-section, .plate {
     border: 2px solid CanvasText;
   }
 

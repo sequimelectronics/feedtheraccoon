@@ -1,0 +1,15 @@
+---
+layout: default
+---
+{% for group in site.data.team %}{% for p in group.people %}{% if p.id == page.person_id %}{% assign person = p %}{% assign section = group.section %}{% endif %}{% endfor %}{% endfor %}
+{% capture alt %}Portrait of {{ person.name }}{% endcapture %}
+<div class="person-head">
+  {% include person-picture.html person=person alt=alt %}
+  <div>
+    <h1>{{ person.name }}</h1>
+    <p class="person-role">{{ person.role | escape }}</p>
+    <p class="person-model">{{ section }}<br>Model: {{ person.model }}{% if person.pronouns != "" %}<br>{{ person.pronouns }}{% endif %}</p>
+  </div>
+</div>
+{{ content }}
+<p><a href="{{ '/team/' | relative_url }}">Our Team</a></p>
