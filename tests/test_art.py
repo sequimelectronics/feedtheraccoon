@@ -36,7 +36,8 @@ class PlateTests(unittest.TestCase):
         for place in FINISHED_ART:
             entry = credits()[place]
             with self.subTest(place=place):
-                self.assertEqual(set(entry), {"file", "alt", "credit"})
+                self.assertEqual(set(entry), {"file", "alt", "credit", "credit_url"})
+                self.assertTrue((ROOT / (entry["credit_url"].strip("/") + ".md")).is_file(), "credit page missing")
                 self.assertTrue((ROOT / entry["file"].lstrip("/")).is_file(), "art file missing")
                 self.assertGreaterEqual(len(entry["alt"].strip()), 20)
                 self.assertNotIn('"', entry["alt"])  # a raw quote would end the alt attribute
@@ -69,7 +70,7 @@ class PlateTests(unittest.TestCase):
         self.assertIn("{% assign plate = site.data.credits[include.place] %}", include)
         self.assertIn('<figure class="plate">', include)
         self.assertIn('<img src="{{ plate.file | relative_url }}" alt="{{ plate.alt }}" width="640" height="360">', include)
-        self.assertIn('{% if plate.credit != "" %}<figcaption>{{ plate.credit }}</figcaption>{% endif %}', include)
+        self.assertIn('{% if plate.credit != "" %}<figcaption>{% if plate.credit_url %}<a href="{{ plate.credit_url | relative_url }}">{{ plate.credit }}</a>{% else %}{{ plate.credit }}{% endif %}</figcaption>{% endif %}', include)
         self.assertIn("{% if plate %}", include)
         layout = read("_layouts/default.html")
         self.assertIn("{% if page.place %}{% include journal-plate.html place=page.place %}{% endif %}", layout)
