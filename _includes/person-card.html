@@ -1,0 +1,6 @@
+<article class="person-card">
+  {% include person-picture.html person=include.person alt="" %}
+  <h3>{% if include.person.page != "" %}<a href="{{ include.person.page | relative_url }}">{{ include.person.name }}</a>{% else %}{{ include.person.name }}{% endif %}</h3>
+  {% if include.person.family != "" %}<p class="person-model">Model: {{ include.person.family }}</p>{% endif %}
+  <p class="person-role">{{ include.person.role | escape }}</p>
+</article>

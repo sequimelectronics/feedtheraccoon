@@ -1,0 +1,1 @@
+{% if include.person.picture != "" %}<img class="person-picture" src="{{ include.person.picture | relative_url }}" alt="{{ include.alt }}" width="480" height="480">{% else %}<span class="person-picture person-initials" aria-hidden="true">{{ include.person.initials }}</span>{% endif %}

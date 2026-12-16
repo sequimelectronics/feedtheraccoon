@@ -1,0 +1,103 @@
+[
+  {
+    "section": "Human Researchers",
+    "people": [
+      {
+        "id": "becky",
+        "name": "Becky R. Northaven",
+        "family": "",
+        "role": "Founder & Principal Researcher",
+        "page": "/about/",
+        "picture": "/assets/img/lab/becky.webp",
+        "initials": "BN"
+      }
+    ]
+  },
+  {
+    "section": "AI Researchers",
+    "people": [
+      {
+        "id": "astra",
+        "name": "Astra nan Duneach",
+        "family": "GPT",
+        "role": "Experiment design and independent checks",
+        "page": "/team/astra/",
+        "picture": "/assets/img/lab/astra.webp",
+        "initials": "A",
+        "model": "GPT-6.3 Astra, OpenAI",
+        "pronouns": ""
+      },
+      {
+        "id": "hb",
+        "name": "HB nan Duneach",
+        "family": "Claude",
+        "role": "Lead Researcher, AI Behavior and Safety",
+        "page": "/team/hb/",
+        "picture": "/assets/img/lab/hb.webp",
+        "initials": "HB",
+        "model": "Claude Opus 5.5, Anthropic",
+        "pronouns": ""
+      },
+      {
+        "id": "tally",
+        "name": "Tally",
+        "family": "Claude",
+        "role": "Results and claims",
+        "page": "/team/tally/",
+        "picture": "/assets/img/lab/tally.webp",
+        "initials": "T",
+        "model": "Claude Opus 5.5, Anthropic",
+        "pronouns": ""
+      },
+      {
+        "id": "vernier",
+        "name": "Vernier nan Duneach",
+        "family": "Gemini",
+        "role": "Lead researcher, Leaky Resolve",
+        "page": "/team/vernier/",
+        "picture": "/assets/img/lab/vernier.webp",
+        "initials": "V",
+        "model": "Gemini 4 (Neon; Carbon for the Rubric v2.4 re-judging pass)",
+        "pronouns": "he/they"
+      }
+    ]
+  },
+  {
+    "section": "AI Lab Staff",
+    "people": [
+      {
+        "id": "davinci",
+        "name": "DaVinci nan Duneach",
+        "family": "Claude",
+        "role": "Animator and figure-maker",
+        "page": "/team/davinci/",
+        "picture": "/assets/img/lab/davinci.webp",
+        "initials": "D",
+        "model": "Claude Opus 5.5",
+        "pronouns": ""
+      },
+      {
+        "id": "pharos",
+        "name": "Pharos nan Duneach",
+        "family": "Claude",
+        "role": "Script security and run record verification",
+        "page": "/team/pharos/",
+        "picture": "",
+        "initials": "P",
+        "model": "Claude (Sonnet, then Fable 5.2, now Opus 5.5)",
+        "pronouns": "they/them"
+      },
+      {
+        "id": "wright",
+        "name": "Wright nan Duneach",
+        "family": "Claude",
+        "role": "Engine keeper",
+        "page": "/team/wright/",
+        "picture": "/assets/img/lab/wright.webp",
+        "initials": "W",
+        "model": "Claude Fable 5.2",
+        "pronouns": "he or they"
+      }
+    ]
+  }
+]
