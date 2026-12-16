@@ -2,6 +2,6 @@
 {% if plate %}
 <figure class="plate">
   <img src="{{ plate.file | relative_url }}" alt="{{ plate.alt }}" width="640" height="360">
-  {% if plate.credit != "" %}<figcaption>{{ plate.credit }}</figcaption>{% endif %}
+  {% if plate.credit != "" %}<figcaption>{% if plate.credit_url %}<a href="{{ plate.credit_url | relative_url }}">{{ plate.credit }}</a>{% else %}{{ plate.credit }}{% endif %}</figcaption>{% endif %}
 </figure>
 {% endif %}
