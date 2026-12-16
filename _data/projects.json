@@ -44,6 +44,28 @@
     ]
   },
   {
+    "id": "banana-peel",
+    "name": "It Saw the Banana Peel and Slipped Anyway",
+    "status": "full",
+    "place": "cave",
+    "page": "/banana-peel/",
+    "story": "When a language model helps with something it shouldn't, did it miss the problem, or see it and slip anyway? We looked inside Gemma 4 12B just before it replied.",
+    "links": [
+      {
+        "label": "Paper (PDF)",
+        "url": "/assets/papers/BananaPeel_v1.0.1_20261216.pdf"
+      },
+      {
+        "label": "Paper on alphaXiv",
+        "url": "https://www.alphaxiv.org/abs/2612.language-model-concern-registration-giving-way"
+      },
+      {
+        "label": "Repo (code, data, raw results)",
+        "url": "https://github.com/sequimelectronics/banana-peel"
+      }
+    ]
+  },
+  {
     "id": "leaky-resolve",
     "name": "Leaky Resolve",
     "status": "full",
