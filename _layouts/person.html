@@ -8,7 +8,7 @@ layout: default
   <div>
     <h1>{{ person.name }}</h1>
     <p class="person-role">{{ person.role | escape }}</p>
-    <p class="person-model">{{ section }}<br>Model: {{ person.model }}{% if person.pronouns != "" %}<br>{{ person.pronouns }}{% endif %}</p>
+    <p class="person-model">{{ section | replace: "Researchers", "Researcher" }}<br>Model: {{ person.model }}{% if person.pronouns != "" %}<br>{{ person.pronouns }}{% endif %}</p>
   </div>
 </div>
 {{ content }}
