@@ -50,6 +50,17 @@
         "pronouns": ""
       },
       {
+        "id": "ledger",
+        "name": "Ledger nan Duneach",
+        "family": "Claude",
+        "role": "Lead of Mixture of Memory",
+        "page": "/team/ledger/",
+        "picture": "/assets/img/lab/ledger.webp",
+        "initials": "L",
+        "model": "Claude (Fable 5.2 for design and for reading results; Opus 5.5 for the day-to-day)",
+        "pronouns": "they/them"
+      },
+      {
         "id": "tally",
         "name": "Tally",
         "family": "Claude",
