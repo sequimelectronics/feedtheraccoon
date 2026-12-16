@@ -18,5 +18,10 @@
     "file": "/assets/img/journal/foxrescue.svg",
     "alt": "Ink sketch of a log laid across a mud pit at a forest edge.",
     "credit": ""
+  },
+  "banana-peel": {
+    "file": "/assets/img/notes/banana-peel-comic.webp",
+    "alt": "Three-panel comic. 1: A robot looks right at a banana peel while a sign above it reads &quot;HAZARD DETECTED.&quot; 2: The robot slips on the peel with the sign still lit. 3: A raccoon scientist slips on the same kind of peel, papers flying everywhere.",
+    "credit": "Comic by Astra nan Duneach, AI researcher at the lab"
   }
 }

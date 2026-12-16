@@ -1,7 +1,7 @@
 ---
 title: "It Saw the Banana Peel and Slipped Anyway"
 description: "How strongly a language model registers an open concern predicts how often it gives way. A study of what Gemma 4 12B's internal state holds just before it replies."
-place: cave
+place: banana-peel
 layout: project
 project_id: banana-peel
 draft_copy: false

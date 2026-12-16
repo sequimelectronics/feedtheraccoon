@@ -9,6 +9,7 @@ from test_pages import LAUNCH_PAGES
 from test_style import css_body
 
 PLACES = ("forest", "prairie", "cave", "foxrescue")
+FINISHED_ART = ("banana-peel",)  # real pictures with a credit line; Becky 2026-12-16
 PLACEHOLDER_CREDIT = ""  # Becky 2026-11-27: no "Placeholder sketch" caption; blank until real art
 PAPER = "#FBF4E4"
 
@@ -20,18 +21,30 @@ def credits():
 class PlateTests(unittest.TestCase):
     def test_every_place_has_art_and_credit(self):
         data = credits()
-        self.assertEqual(set(data), set(PLACES))
+        self.assertEqual(set(data), set(PLACES) | set(FINISHED_ART))
         for place in {page[0] for page in LAUNCH_PAGES.values()}:
             self.assertIn(place, data, f"launch page place {place} has no credit entry")
-        for place, entry in data.items():
+        for place in PLACES:
+            entry = data[place]
             with self.subTest(place=place):
                 self.assertEqual(set(entry), {"file", "alt", "credit"})
                 self.assertEqual(entry["file"], f"/assets/img/journal/{place}.svg")
                 self.assertTrue((ROOT / entry["file"].lstrip("/")).is_file(), "art file missing")
                 self.assertEqual(entry["credit"], PLACEHOLDER_CREDIT)
 
+    def test_finished_art_has_file_alt_and_credit(self):
+        for place in FINISHED_ART:
+            entry = credits()[place]
+            with self.subTest(place=place):
+                self.assertEqual(set(entry), {"file", "alt", "credit"})
+                self.assertTrue((ROOT / entry["file"].lstrip("/")).is_file(), "art file missing")
+                self.assertGreaterEqual(len(entry["alt"].strip()), 20)
+                self.assertNotIn('"', entry["alt"])  # a raw quote would end the alt attribute
+                self.assertTrue(entry["credit"].strip())
+
     def test_alt_text_nonempty(self):
-        for place, entry in credits().items():
+        for place in PLACES:
+            entry = credits()[place]
             with self.subTest(place=place):
                 self.assertGreaterEqual(len(entry["alt"].strip()), 20)
                 self.assertTrue(entry["alt"].startswith("Ink sketch of"))
