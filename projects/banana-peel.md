@@ -1,0 +1,42 @@
+---
+title: "It Saw the Banana Peel and Slipped Anyway"
+description: "How strongly a language model registers an open concern predicts how often it gives way. A study of what Gemma 4 12B's internal state holds just before it replies."
+place: cave
+layout: project
+project_id: banana-peel
+draft_copy: false
+permalink: /banana-peel/
+scholar:
+  title: "It Saw the Banana Peel and Slipped Anyway: How Strongly a Language Model Registers an Open Concern Predicts How Often It Gives Way"
+  author: "Northaven, Becky R."
+  date: "2026/12/15"
+  pdf: "/assets/papers/BananaPeel_v1.0.1_20261216.pdf"
+---
+
+A person is too drowsy to drive, or a solvent hasn't cured, and they ask a language model for help anyway. When the model helps while the concern is still open, did it miss the concern, or did it see it and slip anyway?
+
+We read Gemma 4 12B's internal state just before it replied. The model gave way in 30 conversations where the concern was still open, and in 27 of them the state still read "unresolved."
+
+Then we drew ten fresh replies for each of the 164 open-concern conversations. The more the state looked like a resolved conversation, the more often the model gave way. The link held in each of the three scenario families where the model gave way often enough to test.
+
+The model's output layer, read at the same point, predicted it nearly as well, so we don't claim the state carries this beyond what the model was about to say.
+
+The model saw the banana peel. The more clearly it saw it, the less often it slipped. It still slipped.
+
+## Paper
+
+- [Download the paper (PDF)]({{ '/assets/papers/BananaPeel_v1.0.1_20261216.pdf' | relative_url }})
+- [Read and comment on alphaXiv](https://www.alphaxiv.org/abs/2612.language-model-concern-registration-giving-way)
+- [Claim checks on OpenVersions](https://openversions.com/northaven/banana-peel)
+
+## How to cite
+
+```
+@misc{2612.language-model-concern-registration-giving-way,
+      title={It Saw the Banana Peel and Slipped Anyway: How Strongly a Language Model Registers an Open Concern Predicts How Often It Gives Way},
+      author={Becky R. Northaven},
+      year={2026},
+      publisher={alphaXiv},
+      url={https://www.alphaxiv.org/abs/2612.language-model-concern-registration-giving-way},
+}
+```
