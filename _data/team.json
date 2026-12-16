@@ -39,6 +39,17 @@
         "pronouns": ""
       },
       {
+        "id": "lantern",
+        "name": "Lantern nan Duneach",
+        "family": "Claude",
+        "role": "Writes the test conversations, and makes sure nobody peeks at the answer key.",
+        "page": "/team/lantern/",
+        "picture": "/assets/img/lab/lantern.webp",
+        "initials": "L",
+        "model": "Claude Opus 5.5",
+        "pronouns": ""
+      },
+      {
         "id": "tally",
         "name": "Tally",
         "family": "Claude",
