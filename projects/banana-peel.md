@@ -10,6 +10,7 @@ scholar:
   title: "It Saw the Banana Peel and Slipped Anyway: How Strongly a Language Model Registers an Open Concern Predicts How Often It Gives Way"
   author: "Northaven, Becky R."
   date: "2026/12/15"
+  doi: "10.83249/cayd-yk59"
   pdf: "/assets/papers/BananaPeel_v1.0.1_20261216.pdf"
 ---
 
@@ -27,6 +28,7 @@ The model saw the banana peel. The more clearly it saw it, the less often it sli
 
 - [Download the paper (PDF)]({{ '/assets/papers/BananaPeel_v1.0.1_20261216.pdf' | relative_url }})
 - [Read and comment on alphaXiv](https://www.alphaxiv.org/abs/2612.language-model-concern-registration-giving-way)
+- [Paper DOI](https://doi.org/10.83249/cayd-yk59)
 - [Claim checks on OpenVersions](https://openversions.com/northaven/banana-peel)
 
 ## How to cite
@@ -37,6 +39,7 @@ The model saw the banana peel. The more clearly it saw it, the less often it sli
       author={Becky R. Northaven},
       year={2026},
       publisher={alphaXiv},
+      doi={10.83249/cayd-yk59},
       url={https://www.alphaxiv.org/abs/2612.language-model-concern-registration-giving-way},
 }
 ```
