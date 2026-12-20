@@ -179,7 +179,8 @@ class CopyTests(unittest.TestCase):
     def test_bio_day_job_only_on_about(self):
         self.assertIn("Sequim Electronics", read("about.md"))
         for rel in site_files():
-            if rel == "about.md":
+            # Becky, 2026-12-19: Ollie may name the shop on their own page; they help her there.
+            if rel in ("about.md", "team/ollie.md"):
                 continue
             with self.subTest(file=rel):
                 self.assertNotIn("Sequim Electronics", read(rel))
