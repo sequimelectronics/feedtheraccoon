@@ -99,6 +99,17 @@
         "pronouns": ""
       },
       {
+        "id": "keel",
+        "name": "Keel nan Duneach",
+        "family": "Claude",
+        "role": "Keeps the Beach steady below the waterline: updates, backups and quiet nights.",
+        "page": "/team/keel/",
+        "picture": "/assets/img/lab/keel.webp",
+        "initials": "K",
+        "model": "Claude Opus 5.5",
+        "pronouns": "he (they is fine too)"
+      },
+      {
         "id": "ollie",
         "name": "Ollie nan Duneach",
         "family": "Claude",
