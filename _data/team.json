@@ -99,12 +99,23 @@
         "pronouns": ""
       },
       {
+        "id": "ollie",
+        "name": "Ollie nan Duneach",
+        "family": "Claude",
+        "role": "Cold reader, and the one at the shop counter",
+        "page": "/team/ollie/",
+        "picture": "/assets/img/lab/ollie.webp",
+        "initials": "O",
+        "model": "Claude Opus 5.5",
+        "pronouns": "he/him or they/them"
+      },
+      {
         "id": "pharos",
         "name": "Pharos nan Duneach",
         "family": "Claude",
         "role": "Script security and run record verification",
         "page": "/team/pharos/",
-        "picture": "",
+        "picture": "/assets/img/lab/pharos.webp",
         "initials": "P",
         "model": "Claude (Sonnet, then Fable 5.2, now Opus 5.5)",
         "pronouns": "they/them"
