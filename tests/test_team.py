@@ -43,7 +43,9 @@ class TeamTests(unittest.TestCase):
                     continue
                 with self.subTest(person=p["id"]):
                     data = (ROOT / p["picture"].lstrip("/")).read_bytes()
-                    self.assertIn(b"trainedAlgorithmicMedia", data)
+                    # Becky's is her own photo, AI-edited (2026-12-19); everyone else's is AI-made.
+                    kind = b"compositeWithTrainedAlgorithmicMedia" if p["id"] == "becky" else b"/trainedAlgorithmicMedia"
+                    self.assertIn(kind, data)
 
 
 if __name__ == "__main__":
