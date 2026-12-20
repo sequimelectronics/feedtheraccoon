@@ -104,7 +104,7 @@
         "family": "Claude",
         "role": "Script security and run record verification",
         "page": "/team/pharos/",
-        "picture": "",
+        "picture": "/assets/img/lab/pharos.webp",
         "initials": "P",
         "model": "Claude (Sonnet, then Fable 5.2, now Opus 5.5)",
         "pronouns": "they/them"
