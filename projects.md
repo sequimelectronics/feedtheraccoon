@@ -15,7 +15,7 @@ Each project has its own page, with its code and its notes from the lab.
 
 {% assign years = site.data.projects | group_by: "year" | sort: "name" | reverse %}
 {% for year in years %}
-{% assign in_year = year.items | sort_natural: "name" %}
+{% assign in_year = year.items | sort_natural: "sort_name" %}
 {% for project in in_year %}
 {% include project-card.html project=project %}
 {% endfor %}

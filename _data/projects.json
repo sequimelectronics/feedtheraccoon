@@ -20,7 +20,8 @@
         "url": "https://github.com/sequimelectronics/fadebench"
       }
     ],
-    "year": 2026
+    "year": 2026,
+    "sort_name": "FadeBench"
   },
   {
     "id": "plato-tell",
@@ -43,7 +44,8 @@
         "url": "https://github.com/sequimelectronics/plato-tell"
       }
     ],
-    "year": 2026
+    "year": 2026,
+    "sort_name": "Plato's Tell"
   },
   {
     "id": "banana-peel",
@@ -66,7 +68,8 @@
         "url": "https://github.com/sequimelectronics/banana-peel"
       }
     ],
-    "year": 2026
+    "year": 2026,
+    "sort_name": "Banana Peel"
   },
   {
     "id": "leaky-resolve",
@@ -85,7 +88,8 @@
         "url": "/lab-notes/2026-11-27-leaky-resolve/"
       }
     ],
-    "year": 2026
+    "year": 2026,
+    "sort_name": "Leaky Resolve"
   },
   {
     "id": "ai-beach",
@@ -100,7 +104,8 @@
         "url": "https://github.com/sequimelectronics/AI-Beach"
       }
     ],
-    "year": 2026
+    "year": 2026,
+    "sort_name": "AI-Beach"
   },
   {
     "id": "debate-hall",
@@ -115,7 +120,8 @@
         "url": "https://github.com/sequimelectronics/DebateHall"
       }
     ],
-    "year": 2026
+    "year": 2026,
+    "sort_name": "Debate Hall"
   },
   {
     "id": "mom",
@@ -125,7 +131,8 @@
     "page": "/projects/mixture-of-memory/",
     "story": "How an AI companion's memories and character could be kept and rebuilt safely.",
     "links": [],
-    "year": 2026
+    "year": 2026,
+    "sort_name": "Mixture-of-Memory (MoM)"
   },
   {
     "id": "moments-to-speak",
@@ -144,7 +151,8 @@
         "url": "https://github.com/sequimelectronics/moments-to-speak/blob/main/docs/TWIN_PUZZLE.md"
       }
     ],
-    "year": 2026
+    "year": 2026,
+    "sort_name": "Moments-to-Speak"
   },
   {
     "id": "judgement-call",
@@ -154,6 +162,7 @@
     "page": "/projects/judgement-call/",
     "story": "A small, fast helper that notices when a conversation may need a check-in.",
     "links": [],
-    "year": 2026
+    "year": 2026,
+    "sort_name": "Judgement Call (JC)"
   }
 ]
