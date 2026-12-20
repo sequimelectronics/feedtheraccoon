@@ -19,7 +19,8 @@
         "label": "Repo",
         "url": "https://github.com/sequimelectronics/fadebench"
       }
-    ]
+    ],
+    "year": 2026
   },
   {
     "id": "plato-tell",
@@ -41,7 +42,8 @@
         "label": "Repo (code, data, raw results)",
         "url": "https://github.com/sequimelectronics/plato-tell"
       }
-    ]
+    ],
+    "year": 2026
   },
   {
     "id": "banana-peel",
@@ -63,7 +65,8 @@
         "label": "Repo (code, data, raw results)",
         "url": "https://github.com/sequimelectronics/banana-peel"
       }
-    ]
+    ],
+    "year": 2026
   },
   {
     "id": "leaky-resolve",
@@ -81,7 +84,8 @@
         "label": "Working note",
         "url": "/lab-notes/2026-11-27-leaky-resolve/"
       }
-    ]
+    ],
+    "year": 2026
   },
   {
     "id": "ai-beach",
@@ -95,7 +99,8 @@
         "label": "Repo",
         "url": "https://github.com/sequimelectronics/AI-Beach"
       }
-    ]
+    ],
+    "year": 2026
   },
   {
     "id": "debate-hall",
@@ -109,7 +114,8 @@
         "label": "Repo",
         "url": "https://github.com/sequimelectronics/DebateHall"
       }
-    ]
+    ],
+    "year": 2026
   },
   {
     "id": "mom",
@@ -118,7 +124,8 @@
     "place": "forest",
     "page": "/projects/mixture-of-memory/",
     "story": "How an AI companion's memories and character could be kept and rebuilt safely.",
-    "links": []
+    "links": [],
+    "year": 2026
   },
   {
     "id": "moments-to-speak",
@@ -136,7 +143,8 @@
         "label": "Try the twin puzzle",
         "url": "https://github.com/sequimelectronics/moments-to-speak/blob/main/docs/TWIN_PUZZLE.md"
       }
-    ]
+    ],
+    "year": 2026
   },
   {
     "id": "judgement-call",
@@ -145,6 +153,7 @@
     "place": "foxrescue",
     "page": "/projects/judgement-call/",
     "story": "A small, fast helper that notices when a conversation may need a check-in.",
-    "links": []
+    "links": [],
+    "year": 2026
   }
 ]

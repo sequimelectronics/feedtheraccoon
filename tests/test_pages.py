@@ -116,10 +116,17 @@ class ProjectDataTests(unittest.TestCase):
             },
         )
 
+    def test_projects_page_sorts_newest_year_then_name(self):
+        # Becky, 2026-12-19: newest year first, alphabetical inside each year.
+        page = read("projects.md")
+        self.assertIn('group_by: "year" | sort: "name" | reverse', page)
+        self.assertIn('year.items | sort_natural: "name"', page)
+
     def test_project_fields(self):
         for p in projects():
             with self.subTest(project=p.get("id")):
-                self.assertEqual(set(p.keys()), {"id", "name", "status", "place", "page", "story", "links"})
+                self.assertEqual(set(p.keys()), {"id", "name", "status", "place", "page", "story", "links", "year"})
+                self.assertIsInstance(p["year"], int)
                 self.assertTrue(p["page"].startswith("/") and p["page"].endswith("/"))
                 self.assertTrue(p["name"].strip())
                 self.assertTrue(p["story"].strip())
