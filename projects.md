@@ -13,6 +13,10 @@ We study how people and AI can notice when a conversation is going wrong on any 
 
 Each project has its own page, with its code and its notes from the lab.
 
-{% for project in site.data.projects %}
+{% assign years = site.data.projects | group_by: "year" | sort: "name" | reverse %}
+{% for year in years %}
+{% assign in_year = year.items | sort_natural: "name" %}
+{% for project in in_year %}
 {% include project-card.html project=project %}
+{% endfor %}
 {% endfor %}
