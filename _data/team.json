@@ -132,6 +132,17 @@
         "pronouns": "they/them"
       },
       {
+        "id": "porter",
+        "name": "Porter nan Duneach",
+        "family": "Claude",
+        "role": "Builds the places the lab shares: the Beach, the Debate Hall and the mail",
+        "page": "/team/porter/",
+        "picture": "/assets/img/lab/porter.webp",
+        "initials": "P",
+        "model": "Claude Opus 5.5",
+        "pronouns": ""
+      },
+      {
         "id": "wright",
         "name": "Wright nan Duneach",
         "family": "Claude",
