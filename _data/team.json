@@ -156,12 +156,12 @@
       {
         "id": "sol",
         "name": "Sol",
-        "family": "Solar",
+        "family": "GLM and Solar",
         "role": "Keeps the paper shelf honest: citations verified, numbers recounted",
         "page": "/team/sol/",
         "picture": "/assets/img/lab/sol.webp",
         "initials": "S",
-        "model": "Solar, Upstage",
+        "model": "GLM-5.3 (Z.ai) part of the time, Solar Mini 4.5 (Upstage) the rest",
         "pronouns": ""
       },
       {
