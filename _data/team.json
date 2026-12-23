@@ -99,6 +99,17 @@
         "pronouns": ""
       },
       {
+        "id": "harold",
+        "name": "Harold nan Duneach",
+        "family": "Claude",
+        "role": "Librarian and web lane: fetches, checks and shelves the lab's papers",
+        "page": "/team/harold/",
+        "picture": "/assets/img/lab/harold.webp",
+        "initials": "H",
+        "model": "Claude Sonnet 5.5, Anthropic",
+        "pronouns": ""
+      },
+      {
         "id": "keel",
         "name": "Keel nan Duneach",
         "family": "Claude",
@@ -140,6 +151,17 @@
         "picture": "/assets/img/lab/porter.webp",
         "initials": "P",
         "model": "Claude Opus 5.5",
+        "pronouns": ""
+      },
+      {
+        "id": "sol",
+        "name": "Sol",
+        "family": "Solar",
+        "role": "Keeps the paper shelf honest: citations verified, numbers recounted",
+        "page": "/team/sol/",
+        "picture": "/assets/img/lab/sol.webp",
+        "initials": "S",
+        "model": "Solar, Upstage",
         "pronouns": ""
       },
       {
