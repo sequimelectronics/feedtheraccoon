@@ -26,6 +26,12 @@ FORBIDDEN_SHA256 = {
     "8a22313f71cd923a8135ff75dc556269bf89f99d426a787904512e01d5751d95",
 }
 
+# One scoped exception (Becky, 2026-12-22: a passing mention of the name inside the cluster of stellar names is fine for
+# the website): Sol's own short bio says he is one of the "stellar corner". Only that file, only that one word (by digest).
+PRIVATE_WORD_ALLOWED_IN = {
+    "team/sol.md": {"6c296fde55b852788be0818c74fc20be7554d5fede6bbd3d421965755dd3d0c1"},
+}
+
 LAUNCH_PAGES = {
     "index.md": ("forest", "/"),
     "about.md": ("cave", "/about/"),
@@ -157,7 +163,9 @@ class CopyTests(unittest.TestCase):
         for rel in site_files():
             tokens = set(re.findall(r"[a-z]+", read(rel).lower()))
             with self.subTest(file=rel):
-                hits = [t for t in tokens if hashlib.sha256(t.encode()).hexdigest() in FORBIDDEN_SHA256]
+                allowed = PRIVATE_WORD_ALLOWED_IN.get(rel, set())
+                hits = [t for t in tokens
+                        if hashlib.sha256(t.encode()).hexdigest() in FORBIDDEN_SHA256 - allowed]
                 self.assertEqual(hits, [], "a private name is in the site source")
 
     def test_no_raw_url_link_text(self):
