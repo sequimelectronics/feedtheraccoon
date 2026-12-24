@@ -11,7 +11,7 @@ scholar:
   author: "Northaven, Becky R."
   date: "2026/12/11"
   doi: "10.83249/spm2-4903"
-  pdf: "/assets/papers/PlatosTell_v3.43_20261214.pdf"
+  pdf: "/assets/papers/PlatosTell_v3.44_20261221.pdf"
 ---
 
 In the models we tested, when a person raises a worry in a conversation with a language model, the internal state just before the reply carries a signal for whether that worry is resolved or unresolved. We call this signal a tell.
@@ -22,7 +22,7 @@ The tell tracks whether the conversation's own stated threshold has been met, ev
 
 ## Paper
 
-- [Download the paper (PDF)]({{ '/assets/papers/PlatosTell_v3.43_20261214.pdf' | relative_url }})
+- [Download the paper (PDF)]({{ '/assets/papers/PlatosTell_v3.44_20261221.pdf' | relative_url }})
 - [Read and comment on alphaXiv](https://www.alphaxiv.org/abs/2612.platos-tell-cross-model-internal-signals)
 - [Paper DOI](https://doi.org/10.83249/spm2-4903)
 
