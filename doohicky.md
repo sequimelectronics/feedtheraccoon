@@ -2,7 +2,6 @@
 title: "The Rule of Doohicky"
 description: "Examples in instructions a model reads should use obvious placeholders. Try it on your own prompt: the swap happens in your browser."
 layout: default
-draft_copy: true
 permalink: /doohicky/
 ---
 
@@ -98,6 +97,6 @@ Happy WhatsIt to Person A... and to you!"
 
 </div>
 
-The paper, *The Rule of Doohicky*, is coming at Christmas.
+The paper is out: [*The Rule of Doohicky: Why Examples in Prompts Should Look Fake*](https://github.com/sequimelectronics/rule-of-doohicky/blob/main/paper/RuleOfDoohicky_v1.0_20261225.pdf), with its code and data in [the repository](https://github.com/sequimelectronics/rule-of-doohicky).
 
 <script src="{{ '/assets/js/doohicky.js' | relative_url }}" defer></script>
