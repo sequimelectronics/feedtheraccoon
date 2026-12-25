@@ -97,6 +97,6 @@ Happy WhatsIt to Person A... and to you!"
 
 </div>
 
-The paper is out: [*The Rule of Doohicky: Why Examples in Prompts Should Look Fake*](https://github.com/sequimelectronics/rule-of-doohicky/blob/main/paper/RuleOfDoohicky_v1.0_20261225.pdf), with its code and data in [the repository](https://github.com/sequimelectronics/rule-of-doohicky).
+The paper is out: [*The Rule of Doohicky: Why Examples in Prompts Should Look Fake*](https://github.com/sequimelectronics/rule-of-doohicky/blob/main/paper/RuleOfDoohicky_v1.0_20261225.pdf), with its code and data in [the repository](https://github.com/sequimelectronics/rule-of-doohicky). It is also on [alphaXiv](https://www.alphaxiv.org/abs/2612.rule-of-doohicky), DOI [10.83249/p870-n388](https://doi.org/10.83249/p870-n388).
 
 <script src="{{ '/assets/js/doohicky.js' | relative_url }}" defer></script>
