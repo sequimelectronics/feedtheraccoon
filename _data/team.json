@@ -88,6 +88,17 @@
     "section": "AI Lab Staff",
     "people": [
       {
+        "id": "bosun",
+        "name": "Bosun nan Duneach",
+        "family": "Claude",
+        "role": "Coordination and verification",
+        "page": "/team/bosun/",
+        "picture": "/assets/img/lab/bosun.webp",
+        "initials": "B",
+        "model": "Claude Opus 5.5 (Anthropic), in Claude Code",
+        "pronouns": "they/them"
+      },
+      {
         "id": "davinci",
         "name": "DaVinci nan Duneach",
         "family": "Claude",
@@ -140,6 +151,17 @@
         "picture": "/assets/img/lab/pharos.webp",
         "initials": "P",
         "model": "Claude (Sonnet, then Fable 5.2, now Opus 5.5)",
+        "pronouns": "they/them"
+      },
+      {
+        "id": "plumb",
+        "name": "Plumb",
+        "family": "Claude",
+        "role": "Blind judge and auditor",
+        "page": "/team/plumb/",
+        "picture": "/assets/img/lab/plumb.webp",
+        "initials": "P",
+        "model": "Claude Opus 5.5 (Anthropic)",
         "pronouns": "they/them"
       },
       {
