@@ -72,6 +72,30 @@
     "sort_name": "Banana Peel"
   },
   {
+    "id": "rule-of-doohicky",
+    "name": "The Rule of Doohicky",
+    "status": "full",
+    "place": "forest",
+    "page": "/rule-of-doohicky/",
+    "story": "Examples in a model's instructions should look fake. We tested why: a real-looking example gets recited as if it were memory, and an accurate one looks exactly like memory working.",
+    "links": [
+      {
+        "label": "Paper (PDF)",
+        "url": "/assets/papers/RuleOfDoohicky_v1.0_20261225.pdf"
+      },
+      {
+        "label": "Paper on alphaXiv",
+        "url": "https://www.alphaxiv.org/abs/2612.rule-of-doohicky"
+      },
+      {
+        "label": "Repo (code, data, raw results)",
+        "url": "https://github.com/sequimelectronics/rule-of-doohicky"
+      }
+    ],
+    "year": 2026,
+    "sort_name": "Rule of Doohicky"
+  },
+  {
     "id": "leaky-resolve",
     "name": "Leaky Resolve",
     "status": "full",
