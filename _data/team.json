@@ -95,7 +95,7 @@
         "page": "/team/bosun/",
         "picture": "/assets/img/lab/bosun.webp",
         "initials": "B",
-        "model": "Claude Opus 5.5 (Anthropic), in Claude Code",
+        "model": "Claude Sonnet 5.5 (Anthropic), in Claude Code",
         "pronouns": "they/them"
       },
       {
