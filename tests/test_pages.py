@@ -187,7 +187,7 @@ class CopyTests(unittest.TestCase):
 
     def test_nav_marks_current_page(self):
         header = read("_includes/header.html")
-        for url in ("/fadebench/", "/about/", "/contact/"):
+        for url in ("/fadebench/", "/publications/", "/about/", "/contact/"):
             with self.subTest(url=url):
                 self.assertIn("page.url == '" + url + "'", header)
         self.assertIn('aria-current="page"', header)
