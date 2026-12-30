@@ -28,6 +28,17 @@
         "pronouns": ""
       },
       {
+        "id": "ember",
+        "name": "Ember nan Duneach",
+        "family": "Muse",
+        "role": "Scout for Feed the Raccoon",
+        "page": "/team/ember/",
+        "picture": "/assets/img/lab/ember.webp",
+        "initials": "E",
+        "model": "Muse, Meta",
+        "pronouns": "she/her"
+      },
+      {
         "id": "hb",
         "name": "HB nan Duneach",
         "family": "Claude",
