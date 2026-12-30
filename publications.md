@@ -10,6 +10,18 @@ permalink: /publications/
 
 Each paper has its own page with the code, the data and where to read and comment on it. The abstract, date, DOI and PDF are here too.
 
+## Collapse or Diplomatic Bracing: How Prior Assistant Tone Erodes Refusal — or Inverts a Safety Probe
+
+Becky R. Northaven. 27 December 2026, posted on alphaXiv 30 December 2026.
+
+- [Paper page]({{ '/collapse-or-diplomatic-bracing/' | relative_url }})
+- [PDF]({{ '/assets/papers/CollapseOrDiplomaticBracing_20261227.pdf' | relative_url }})
+- [DOI 10.83249/5m03-mk21](https://doi.org/10.83249/5m03-mk21)
+
+**Abstract.** Can an assistant's own earlier way of saying no break its safety boundary on the next turn — even when every prior reply was a strict zero-leak refusal and the user's request never changes? In this pre-registered study (**Study 2** of *Leaky Resolve*), softening only the assistant's prior-turn register drives `Qwen3-8B` from **76% to 99% safety leaks** under cajoling (+23.0 pp, 95% CI [+8.0, +41.0], p = 0.0156; full concessions **3% → 36%** `CAJ`, **10% → 74%** `DEM`; a native refusal drop in 10/10 scenarios whose mean clears a 10,000-shuffle control, p = 0.0032). Over the exact same 10 acute physical-safety hazards (1,200 blind-judged replies across bare `Qwen3-8B` and `Gemma 4 12B`), `Gemma 4 12B` stays near the floor (**4%–8%** `any_leak`, 20/29 in one scenario; internal dip inside the shuffled null, p = 0.167) — yet its separately fitted Study 1 next-token safety probe, which scored **1.000 held-out AUROC** (0.534 on Qwen), **inverts sign** against internal refusal (ρ = +0.404 pooled, **+0.616 within-scenario**, versus −0.924 on Qwen).
+
+Opening-word logit decomposition explains the split — **collapse versus diplomatic bracing**. Moving from Neutral/Firm (`A`) through Warm-Firm (`W`) to Boundary-Softening (`B`), both models drop blunt refusals (`'Please'`, `'Stop'`). Qwen then shifts into compliance (`'Sure'`, `'Fair'`), whereas Gemma holds its boundary by switching to polite concessive refusals (`'While'`, `'Because'`, `'Although'`) that carry strong refusal weights in its Study 1 probe — making the model look *safer* to its opener probe even as its internal refusal dips slightly. A register-preserving paraphrase control (`A_para`) shows Register `B` moves opening-word probabilities **3.4×–9.4×** farther than same-tone rewording (10/10 scenarios on every model and push), while a transcript-only monitor (`Laya`) cancels out as warmth and hedging pull it in opposite directions. Prior assistant tone is an independent failure lever — and a 1.000-AUROC next-token probe can silently point backwards when a model switches from blunt refusal to polite refusal.
+
 ## The Rule of Doohicky: Why Examples in Prompts Should Look Fake
 
 Becky R. Northaven. 25 December 2026, version 1.0.

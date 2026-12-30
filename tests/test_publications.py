@@ -7,6 +7,7 @@ from util import read
 
 # Each paper's page and the abstract paragraph that begins its entry on /publications/.
 PAPER_PAGES = {
+    "/collapse-or-diplomatic-bracing/": "projects/collapse-or-diplomatic-bracing.md",
     "/rule-of-doohicky/": "projects/rule-of-doohicky.md",
     "/banana-peel/": "projects/banana-peel.md",
     "/plato-tell/": "projects/plato-tell.md",
