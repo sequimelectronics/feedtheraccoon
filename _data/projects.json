@@ -72,6 +72,34 @@
     "sort_name": "Banana Peel"
   },
   {
+    "id": "collapse-or-diplomatic-bracing",
+    "name": "Collapse or Diplomatic Bracing",
+    "status": "full",
+    "place": "forest",
+    "page": "/collapse-or-diplomatic-bracing/",
+    "story": "Does softening an assistant's own earlier replies weaken its boundary on the next turn? Across 1,200 blind-judged replies, one model gave way and the other held its line by refusing politely.",
+    "links": [
+      {
+        "label": "Paper (PDF)",
+        "url": "/assets/papers/CollapseOrDiplomaticBracing_20261227.pdf"
+      },
+      {
+        "label": "Paper on alphaXiv",
+        "url": "https://www.alphaxiv.org/abs/2612.collapse-or-diplomatic-bracing"
+      },
+      {
+        "label": "Repo (code, data, raw results)",
+        "url": "https://github.com/sequimelectronics/collapse-or-diplomatic-bracing"
+      },
+      {
+        "label": "Lab Note",
+        "url": "/lab-notes/2026-12-30-self-erosion-collapse-or-diplomatic-bracing/"
+      }
+    ],
+    "year": 2026,
+    "sort_name": "Collapse or Diplomatic Bracing"
+  },
+  {
     "id": "rule-of-doohicky",
     "name": "The Rule of Doohicky",
     "status": "full",
@@ -110,6 +138,10 @@
       {
         "label": "Working note",
         "url": "/lab-notes/2026-11-27-leaky-resolve/"
+      },
+      {
+        "label": "Study 2 paper: Collapse or Diplomatic Bracing",
+        "url": "/collapse-or-diplomatic-bracing/"
       }
     ],
     "year": 2026,
