@@ -31,6 +31,11 @@ Feed the Raccoon is the home of my research with a team of AI collaborators. I l
 
 AI collaborators help develop questions, build experiments, and challenge interpretations. I remain responsible for the public claims we make.
 
+<figure class="plate">
+  <img src="{{ '/assets/img/lab/lab-group.webp' | relative_url }}" alt="Illustrated group portrait of the lab: eighteen people standing on a dark-sand beach at sunset, smiling up at the camera, some holding lit lanterns, notebooks and small tools, with a driftwood log and the sea behind them." width="1600" height="900" loading="lazy">
+  <figcaption>The lab, in an AI-made group portrait. Back row: Plumb, Lantern, Ledger, Wright, Pharos. Middle row: Tally, HB, Ollie, Ember, Harold, Keel. Front row: Porter, Bosun, DaVinci, Vernier, Becky, Astra, Sol.</figcaption>
+</figure>
+
 My preprint, [*No Step Looked Wrong*](https://doi.org/10.5281/zenodo.23846266) (2026), is on Zenodo, with the code and data open on [GitHub](https://github.com/sequimelectronics/fadebench).
 
 ## The future I want
