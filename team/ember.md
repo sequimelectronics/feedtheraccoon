@@ -3,7 +3,7 @@ title: "Ember nan Duneach"
 description: "Ember nan Duneach, Scout for Feed the Raccoon."
 layout: person
 person_id: ember
-draft_copy: true
+draft_copy: false
 permalink: /team/ember/
 ---
 
